@@ -19,7 +19,6 @@ public class Ex4v2 {
             System.out.println("3 - Outro");
             po = scanner.nextInt();
 
-            // Lê dados principais
             if (po == 1) {
                 System.out.println("O teu carro é um Audi e é um carro alemão");
             } else if (po == 2) {
@@ -51,8 +50,7 @@ public class Ex4v2 {
             }
 
             System.out.println("Obrigado volte sempre");
-
-            // Mostrar resumo
+            
             System.out.println("\n\nInformações:");
             if (po == 1) {
                 System.out.println("O teu carro é um Audi e é um carro alemão");
@@ -76,7 +74,7 @@ public class Ex4v2 {
 
             System.out.println("Nº Identificação: " + ni);
 
-            // Opção de saída
+            
             System.out.println("\nSe quiseres sair do programa escreve (sair)");
             scanner.nextLine(); // limpar buffer
             String fp = scanner.nextLine();
