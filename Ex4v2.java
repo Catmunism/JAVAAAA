@@ -24,7 +24,7 @@ public class Ex4v2 {
             } else if (po == 2) {
                 System.out.println("O teu carro é um BMW e é um carro alemão");
             } else {
-                scanner.nextLine(); // limpar buffer
+                scanner.nextLine();
                 System.out.println("Qual a marca do teu carro?");
                 carro = scanner.nextLine();
                 System.out.println("O teu carro é um " + carro);
