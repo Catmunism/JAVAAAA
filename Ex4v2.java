@@ -76,7 +76,7 @@ public class Ex4v2 {
 
             
             System.out.println("\nSe quiseres sair do programa escreve (sair)");
-            scanner.nextLine(); // limpar buffer
+            scanner.nextLine();
             String fp = scanner.nextLine();
 
             if (fp.equalsIgnoreCase("sair")) {
