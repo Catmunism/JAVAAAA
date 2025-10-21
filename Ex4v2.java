@@ -85,5 +85,6 @@ public class Ex4v2 {
                 sair = 1;
             }
         } while (sair == 1);
+        System.out.println("\n BANG")
     }
 }
